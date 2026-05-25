@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d6d6d6;
+    font-family: 'Rajdhani', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* CARD WRAPPER (THIS FIXES ALIGNMENT) */
+.card {
+    width: 340px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    background-color: #1a1a1a;
+}
+
+/* TITLE */
+.card h1 {
+    background-color: #efefef;
+    color: #111;
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    letter-spacing: 4px;
+    padding: 1rem;
+}
+
+/* AUDIO */
+.card audio {
+    width: 100%;
+    display: block;
+    background-color: #efefef;
+    padding: 0.75rem 1rem 1.25rem;
+}
+
+audio::-webkit-media-controls-panel {
+    background-color: #e0e0e0;
+    border-radius: 999px;
+}
